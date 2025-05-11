@@ -25,4 +25,6 @@
 - [Swift Ninja](https://www.youtube.com/watch?v=YBm49qqd7kA)
   - Multiple Videos
   - Beginner
-- [Food Picker]https://www.youtube.com/watch?v=Po8KpvjjQ_M)
+- [Food Picker](https://www.youtube.com/watch?v=Po8KpvjjQ_M)
+  - Multiple Videos
+  - Beginner
