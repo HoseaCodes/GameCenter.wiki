@@ -5,6 +5,7 @@
 - [Donkey Kong Like Gmae](https://www.youtube.com/watch?v=431MtYtTmgs)
   - 3 Hours
   - Beginner
+- [2d Platformer](https://www.youtube.com/watch?v=rTVoyWu8r6g&t=31s)
 
 # Unity 
 ## 2d Games
@@ -14,6 +15,8 @@
   - Watch First in Unity
 - [2d Platformer](https://www.youtube.com/watch?v=Ii-scMenaOQ)
 - [2d Platformer](https://www.youtube.com/watch?v=8NCmjIqtRNs)
+- [Educational Tutorial](https://www.youtube.com/watch?v=025QFeZfeyM)
+- [2d Platformer](https://www.youtube.com/watch?v=Lcdc2v-9PjA)
 
 ## 3d Games
 - [3d Pong](https://www.youtube.com/watch?v=b3xgCUlst88)
