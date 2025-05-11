@@ -57,7 +57,7 @@ From your list, I recommend starting with this modified approach:
    - After completing the basic platformer, add Pokémon-like elements (if that's your interest)
    - For example, add collectible items, then simple NPCs, then basic combat
 
-3. **Complete one full game cycle before expanding scope**
+3. **Complete one [full game cycle](https://github.com/HoseaCodes/GameCenter/wiki/Full-Game-Cycle) before expanding scope**
    - Ensure you can start the game, play through a level, and reach an end condition
    - Only then add more features
 
@@ -92,7 +92,7 @@ Once you've completed your first web game, you can strategically expand:
 ## More Understanding
 
 - [Mastery](https://github.com/HoseaCodes/GameCenter/wiki/Mastery-in-Game-Development)
-- [Full Game Cycle ]()
+- [Full Game Cycle ](https://github.com/HoseaCodes/GameCenter/wiki/Full-Game-Cycle)
 
 ## Conclusion
 
