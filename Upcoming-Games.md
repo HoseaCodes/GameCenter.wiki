@@ -58,7 +58,8 @@
 - [How To](https://reactjsexample.com/a-game-with-two-independent-units-the-players-communicating-with-each-other-using-an-api/)
 - [Gamemap](https://reactjsexample.com/mini-rpg-game-made-with-typescript-and-react-js/#google_vignette)
 - [21 Card Trick](https://reactjsexample.com/21-card-trick-done-in-react/)
-
+- [Basketball](https://reactjsexample.com/fb-basketball-game-clone-built-in-react-js-native/)
+- [Discord Bot Games](https://github.com/adzcai/games-bot)
 
 # Design 
 - [Game View](https://reactjsexample.com/a-game-landing-page-built-with-react-and-vite/)
