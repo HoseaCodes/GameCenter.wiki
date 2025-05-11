@@ -12,6 +12,7 @@
 - [Learning](https://www.youtube.com/watch?v=wrEEIX2fUxE&list)
   - [Earlier](https://www.youtube.com/watch?v=z11CvTZT5Q4)
   - [Earlier2](https://www.youtube.com/watch?v=TJfh8wXbfEw)
+  - [Side Scrolling](https://www.youtube.com/watch?v=OaPQ4yCws-0&list)
 - [Solo Mission](https://www.youtube.com/watch?v=mvlwZs2ehLU)
   - Watched
   - Multiple Videos
