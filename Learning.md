@@ -22,3 +22,7 @@
 - [Space Game](https://www.youtube.com/watch?v=cJy61bOqQpg)
   - Multiple Videos
   - Beginner
+- [Swift Ninja](https://www.youtube.com/watch?v=YBm49qqd7kA)
+  - Multiple Videos
+  - Beginner
+- [Food Picker]https://www.youtube.com/watch?v=Po8KpvjjQ_M)
