@@ -21,6 +21,7 @@
   - Series
   - Beginner
   - Watch Before GTAIV or 3d Player
+- [Forza Horizon](https://www.youtube.com/watch?v=BX8lInUNy2M)
 - [FPS Game](https://www.youtube.com/watch?v=TBlNpZKt5C4)
 - [RPG Game](https://www.youtube.com/watch?v=b8OSwN8jLE0)
 - [FPS Game](https://www.youtube.com/watch?v=iWkSW1oq1FI)
