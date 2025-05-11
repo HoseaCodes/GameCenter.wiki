@@ -24,6 +24,7 @@
 # Classic Games
 - [Hangman](https://reactjsexample.com/word-play-application-built-using-reactjs-and-typescript/)
 - [Connect 4](https://reactjsexample.com/4-in-a-line-game-with-reactjs/)
+- [Scavenger Hunt](https://reactjsexample.com/a-scavenger-hunt-application-built-with-react/)
 
 # Casino Games
 - [Blackjack](https://reactjsexample.com/blackjack-card-game-built-in-react-using-typescript/)
@@ -31,3 +32,6 @@
 # Other
 - [Pokémon Pokédex](https://reactjsexample.com/a-pokemon-minigame-built-with-react-and-consumes-public-pokeapi/)
 - [NFT](https://reactjsexample.com/epic-nft-game-built-with-react-js/)
+- [DrivingDrifiting](https://reactjsexample.com/a-music-game-built-with-react-three-fiber-and-the-spotify-api/)
+- [Pokémon World](https://reactjsexample.com/a-pokemon-like-project-game-where-you-level-up-by-hacking-your-neighbor/#google_vignette)
+- [Harvesters](https://reactjsexample.com/happy-harvesters-apple-orchard-game-using-react/)
