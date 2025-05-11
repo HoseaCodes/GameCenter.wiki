@@ -89,6 +89,11 @@ Once you've completed your first web game, you can strategically expand:
 
 3. **If you want to create mobile games**: Learn React Native before jumping into SpriteKit, as it will leverage your existing React knowledge
 
+## More Understanding
+
+- [Mastery](https://github.com/HoseaCodes/GameCenter/wiki/Mastery-in-Game-Development)
+- [Full Game Cycle ]()
+
 ## Conclusion
 
 Given your software engineering background and tendency toward scope creep, I strongly recommend:
