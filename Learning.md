@@ -7,11 +7,15 @@
   - Beginner
 
 # Unity 
+## 2d Games
 - [2d Angry Birds](https://www.youtube.com/watch?v=QplEeEAJxck)
   - 4 Hours
   - Beginner
   - Watch First in Unity
 - [2d Platformer](https://www.youtube.com/watch?v=Ii-scMenaOQ)
+- [2d Platformer](https://www.youtube.com/watch?v=8NCmjIqtRNs)
+
+## 3d Games
 - [3d Pong](https://www.youtube.com/watch?v=b3xgCUlst88)
 - [1st Person Shooter](https://www.youtube.com/watch?v=rJqP5EesxLk)
   - Series
@@ -19,6 +23,9 @@
   - Watch Before GTAIV or 3d Player
 - [GTAIV](https://www.youtube.com/watch?v=fD5OBGiRN0g)
 - [3d Player](https://www.youtube.com/watch?v=nK_Kdmaq3NI)
+- [3d Car Racing](https://www.youtube.com/watch?v=6Y1bAvRYqbU)
+- [Need of Speed Most Wanted](https://www.youtube.com/watch?v=m5sFO6iMsDo)
+- [Racing Game V2](https://www.youtube.com/watch?v=pdNN-TmcA64&list=PLhWBaV_gmpGUVO0mi0aBoXwtfRdHwjZ7X)
 
 # IOS SpiteKit
 - [Learning](https://www.youtube.com/watch?v=wrEEIX2fUxE&list)
