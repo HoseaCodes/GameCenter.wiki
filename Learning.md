@@ -7,6 +7,18 @@
   - Beginner
 
 # Unity 
+- [2d Angry Birds](https://www.youtube.com/watch?v=QplEeEAJxck)
+  - 4 Hours
+  - Beginner
+  - Watch First in Unity
+- [2d Platformer](https://www.youtube.com/watch?v=Ii-scMenaOQ)
+- [3d Pong](https://www.youtube.com/watch?v=b3xgCUlst88)
+- [1st Person Shooter](https://www.youtube.com/watch?v=rJqP5EesxLk)
+  - Series
+  - Beginner
+  - Watch Before GTAIV or 3d Player
+- [GTAIV](https://www.youtube.com/watch?v=fD5OBGiRN0g)
+- [3d Player](https://www.youtube.com/watch?v=nK_Kdmaq3NI)
 
 # IOS SpiteKit
 - [Learning](https://www.youtube.com/watch?v=wrEEIX2fUxE&list)
@@ -51,6 +63,9 @@
   - How to use device apis?
   - Where does business logic go?
   - Is there any project specific knowledge required? (Like React needs to know webpack)
+- Architecture
+  - How do I explain the game flow, especially complex multiple character flows?
+  - How do I design the topology?
 - Deployment
   - How to deploy the application?
   - How do I debug issues in prod?
