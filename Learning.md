@@ -18,6 +18,7 @@
 - [2d Platformer](https://www.youtube.com/watch?v=8NCmjIqtRNs)
 - [Educational Tutorial](https://www.youtube.com/watch?v=025QFeZfeyM)
 - [2d Platformer](https://www.youtube.com/watch?v=Lcdc2v-9PjA)
+- [Super Mario Brothers](https://www.youtube.com/watch?v=GCkq6XqyJZg)
 
 ## 3d Games
 - [3d Pong](https://www.youtube.com/watch?v=b3xgCUlst88)
