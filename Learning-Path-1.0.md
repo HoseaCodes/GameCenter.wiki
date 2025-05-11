@@ -39,7 +39,7 @@ Based on your experience and goals:
 
 2. **Gradual progression path:**
    - Web game with JavaScript → Web game with a framework → Unity 2D → Unity 3D
-   - Master each step before moving to the next
+   - [Master](https://github.com/HoseaCodes/GameCenter/wiki/Mastery-in-Game-Development) each step before moving to the next
 
 3. **Focus on game mechanics over graphics initially**
    - Use placeholder art to start
